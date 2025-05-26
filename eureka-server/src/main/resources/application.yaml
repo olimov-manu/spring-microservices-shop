@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: eureka-server
+server:
+  port: 8761
+  error:
+    whitelabel:
+      enabled: false
+eureka:
+  client:
+    fetch-registry: false
+    register-with-eureka: false
+    service-url:
+      default-zone: http://localhost:8761/eureka # Адрес обращаясь на который наши микросервисы будут регистрироваться

@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: products-service
+server:
+  port: 0
+  error:
+    whitelabel:
+      enabled: false
+eureka:
+  instance:
+    instance-id: ${spring.application.name}:${random.uuid} # Нужно чтобы каждый экземпляр был уникальным.
+  client:
+    service-url:
+      default-zone: http://localhost:8761/eureka # Адрес обращаясь на который наши микросервисы будут регистрироваться

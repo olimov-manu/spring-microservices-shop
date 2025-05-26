@@ -1,0 +1,4 @@
+databaseChangeLog:
+  - include:
+      file: 10-changeset-users-table.yaml
+      relativeToChangelogFile: true
