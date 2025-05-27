@@ -1,4 +1,4 @@
-package com.projects.usersservice.controllers.configs.filters;
+package com.projects.usersservice.configs.filters;
 
 import com.projects.usersservice.services.JwtService;
 import jakarta.servlet.FilterChain;
@@ -13,7 +13,6 @@ import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.web.authentication.WebAuthenticationDetailsSource;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
-
 import java.io.IOException;
 
 @Component

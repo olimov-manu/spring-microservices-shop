@@ -8,17 +8,22 @@ spring:
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
-      ddl-auto: none
+      ddl-auto: update
     show-sql: true
     properties:
       hibernate:
         dialect: org.hibernate.dialect.PostgreSQLDialect
         format_sql: true
   liquibase:
-   enabled: true
+   enabled: false
    change-log: classpath:db/changelog/db.changelog-master.yaml
 
 logging:
   level:
     org.hibernate.SQL: debug
     org.hibernate.type: trace
+
+security:
+  jwt:
+    secret-key: 87a539c99b6d171d5a4bc08c8544ebb53605ea8296c4d183c6dbdf0268c42579cb3bb2f50d09203d08c05976f7813cf027d290ded504fa34a3317c957ef163e7943c4bbe2f0d1fa118039d6ebcac6d4647e2407c777faa81fc1e149b6af4501bfa1b18f0d6f34d0a9fecab8a2562714d7c1513ed8177f907c553e6bb3050f700a51354b4f67ac68704e0f0e7ad6d8a75ba60936a5b6ec95f495e65d8b2dc4a17b24d8118def1d6ed6c69f40f73d02e4dbca7b1bbb5d1f2975253dc0f6ef9765ad3a458416d6b35e8268f555e5abd207105347169272f0a71eadccf3b8cd5c28eeaef93c22616bf01fd86ca61363bf52c9ef70080d88cc928de4f08ae3d2af5c5
+    token-expiration-time: 86400000

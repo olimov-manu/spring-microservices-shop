@@ -14,10 +14,10 @@ import java.util.function.Function;
 @Service
 public class JwtService {
 
-    @Value(value = "${security.jwt.secretKey}")
+    @Value(value = "${security.jwt.secret-key}")
     private String secretKey;
 
-    @Value(value = "${security.jwt.tokenExpirationTime}")
+    @Value(value = "${security.jwt.token-expiration-time}")
     private int tokenExpiration;
 
     public String generateToken(String subject, Map<String, Object> claims) {

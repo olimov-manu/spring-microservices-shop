@@ -1,11 +1,10 @@
 package com.projects.usersservice.controllers;
 
-import com.projects.usersservice.controllers.requests.CreateUserReq;
-import com.projects.usersservice.controllers.responses.UserCreatedRes;
+import com.projects.usersservice.controllers.requests.RegisterUserReq;
+import com.projects.usersservice.controllers.responses.JwtRes;
 import com.projects.usersservice.services.AuthService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
-import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -20,8 +19,8 @@ public class AuthController {
         this.authService = authService;
     }
 
-    @PostMapping("/authenticate")
-    public ResponseEntity<UserCreatedRes> authenticate(@Valid @RequestBody CreateUserReq createUserReq){
-        return ResponseEntity.ok(authService.authenticate(createUserReq));
+    @PostMapping("/register")
+    public ResponseEntity<JwtRes> register(@Valid @RequestBody RegisterUserReq registerUserReq){
+        return ResponseEntity.ok(authService.register(registerUserReq));
     }
 }
