@@ -1,6 +1,9 @@
 rootProject.name = 'spring-microservices-demo'
 
+<<<<<<< HEAD
 includeBuild('eureka-server')
 includeBuild('products-service')
 includeBuild('api-gateway')
 includeBuild('users-service')
+=======
+>>>>>>> ef438945b06082c497754f483a78068282b2e446

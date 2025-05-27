@@ -1,11 +1,30 @@
+<<<<<<< HEAD
 HELP.md
+=======
+>>>>>>> ef438945b06082c497754f483a78068282b2e446
 .gradle
 build/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
 
+<<<<<<< HEAD
 ### STS ###
+=======
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Eclipse ###
+>>>>>>> ef438945b06082c497754f483a78068282b2e446
 .apt_generated
 .classpath
 .factorypath
@@ -17,6 +36,7 @@ bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 
+<<<<<<< HEAD
 ### IntelliJ IDEA ###
 .idea
 *.iws
@@ -26,6 +46,8 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 
+=======
+>>>>>>> ef438945b06082c497754f483a78068282b2e446
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
@@ -35,3 +57,9 @@ out/
 
 ### VS Code ###
 .vscode/
+<<<<<<< HEAD
+=======
+
+### Mac OS ###
+.DS_Store
+>>>>>>> ef438945b06082c497754f483a78068282b2e446

@@ -1,4 +1,5 @@
 plugins {
+<<<<<<< HEAD
 	id 'java'
 	id 'org.springframework.boot' version '3.4.5'
 	id 'io.spring.dependency-management' version '1.1.7'
@@ -24,3 +25,23 @@ dependencies {
 tasks.named('test') {
 	useJUnitPlatform()
 }
+=======
+    id 'java'
+}
+
+group = 'com.projects'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+}
+
+test {
+    useJUnitPlatform()
+}
+>>>>>>> ef438945b06082c497754f483a78068282b2e446
